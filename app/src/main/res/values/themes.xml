@@ -1,0 +1,4 @@
+<resources>
+    <color name="brand">#F48120</color>
+    <style name="Theme.Clf" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
